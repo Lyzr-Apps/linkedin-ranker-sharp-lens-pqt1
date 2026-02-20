@@ -1,0 +1,22 @@
+{
+  "agent_name": "Candidate Ranker Agent",
+  "agent_id": "6998279dad21b9c50a06f6e9",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "candidates": [
+      {
+        "name": "string",
+        "skills_score": "number",
+        "experience_score": "number",
+        "keyword_score": "number",
+        "overall_score": "number",
+        "justification": "string",
+        "key_skills": ["string"]
+      }
+    ],
+    "total_candidates": "number",
+    "job_summary": "string"
+  }
+}

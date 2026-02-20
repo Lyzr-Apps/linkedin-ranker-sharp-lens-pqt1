@@ -1,0 +1,42 @@
+{
+  "agent_name": "Candidate Ranker Agent",
+  "agent_id": "6998279dad21b9c50a06f6e9",
+  "description": "Analyzes applicant profiles against job requirements. Scores each candidate on skills match, experience level, and keyword relevance. Returns stack-ranked JSON list.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidates": [
+      {
+        "name": "string",
+        "skills_score": "number",
+        "experience_score": "number",
+        "keyword_score": "number",
+        "overall_score": "number",
+        "justification": "string",
+        "key_skills": [
+          "string"
+        ]
+      }
+    ],
+    "total_candidates": "number",
+    "job_summary": "string"
+  },
+  "example_response": {
+    "candidates": [
+      {
+        "name": "sample string",
+        "skills_score": 0,
+        "experience_score": 0,
+        "keyword_score": 0,
+        "overall_score": 0,
+        "justification": "sample string",
+        "key_skills": [
+          "sample string"
+        ]
+      }
+    ],
+    "total_candidates": 0,
+    "job_summary": "sample string"
+  }
+}

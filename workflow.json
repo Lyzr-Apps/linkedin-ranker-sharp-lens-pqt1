@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Job Requirements & Candidates",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "candidate_ranker_agent",
+      "type": "Agent",
+      "label": "Candidate Ranker Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Ranked Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "candidate_ranker_agent"
+    },
+    {
+      "source": "candidate_ranker_agent",
+      "target": "output_node"
+    }
+  ]
+}

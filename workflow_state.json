@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "candidate_ranker_agent": {
+      "agent_id": "6998279dad21b9c50a06f6e9",
+      "name": "Candidate Ranker Agent",
+      "type": "single"
+    }
+  }
+}
